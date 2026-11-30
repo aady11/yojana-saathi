@@ -1,0 +1,507 @@
+{
+  "schemes": [
+    {
+      "id": "pm-kisan",
+      "name": { "en": "PM-KISAN", "hi": "पीएम-किसान" },
+      "fullName": {
+        "en": "Pradhan Mantri Kisan Samman Nidhi",
+        "hi": "प्रधानमंत्री किसान सम्मान निधि"
+      },
+      "benefit": {
+        "en": "₹6,000 a year in three instalments.",
+        "hi": "तीन किस्तों में सालाना ₹6,000।"
+      },
+      "summary": {
+        "en": "Income support for small and marginal farmer families.",
+        "hi": "छोटे और सीमांत किसान परिवारों के लिए आय सहायता।"
+      },
+      "portal": "https://pmkisan.gov.in",
+      "keywords": {
+        "en": ["pm kisan", "pm-kisan", "kisan samman", "farmer scheme", "kisan"],
+        "hi": ["पीएम किसान", "किसान सम्मान", "किसान योजना", "किसान"],
+        "roman": ["pm kisan", "kisan samman", "kisan yojana", "kisan"]
+      },
+      "rules": {
+        "occupations": ["farmer"],
+        "minAge": 18,
+        "maxAge": 99,
+        "gender": "any",
+        "category": "any",
+        "maxIncomeLakh": null
+      },
+      "docIds": ["aadhaar", "landRecord", "bankPassbook", "aadhaarMobile"],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, land record, bank passbook and Aadhaar-linked mobile.",
+          "hi": "आधार, भूमि रिकॉर्ड, बैंक पासबुक और आधार से जुड़ा मोबाइल जुटाएँ।"
+        },
+        {
+          "en": "Open pmkisan.gov.in and choose New Farmer Registration.",
+          "hi": "pmkisan.gov.in खोलें और नया किसान पंजीकरण चुनें।"
+        },
+        {
+          "en": "Register with Aadhaar and fill land and bank details.",
+          "hi": "आधार से रजिस्टर करें और भूमि व बैंक विवरण भरें।"
+        },
+        {
+          "en": "Upload documents and keep the receipt number safe.",
+          "hi": "दस्तावेज़ अपलोड करें और रसीद संख्या सँभालकर रखें।"
+        }
+      ]
+    },
+    {
+      "id": "pm-mudra",
+      "name": { "en": "PM Mudra Yojana", "hi": "पीएम मुद्रा योजना" },
+      "fullName": {
+        "en": "Pradhan Mantri MUDRA Yojana",
+        "hi": "प्रधानमंत्री मुद्रा योजना"
+      },
+      "benefit": {
+        "en": "Collateral-free business loans: Shishu up to ₹50,000, Kishore, Tarun.",
+        "hi": "बिना गारंटी कारोबारी ऋण: शिशु ₹50,000 तक, किशोर, तरुण।"
+      },
+      "summary": {
+        "en": "Business loans for shop owners and artisans, without collateral.",
+        "hi": "दुकानदारों और कारीगरों के लिए बिना गारंटी कारोबारी ऋण।"
+      },
+      "portal": "https://mudra.org.in",
+      "keywords": {
+        "en": ["pm mudra", "mudra", "mudra yojana", "business loan", "shop loan"],
+        "hi": ["मुद्रा", "पीएम मुद्रा", "कारोबार ऋण", "व्यापार ऋण", "दुकान ऋण"],
+        "roman": ["mudra", "karobar loan", "business loan", "dukan loan"]
+      },
+      "rules": {
+        "occupations": ["shopOwner", "artisan"],
+        "minAge": 18,
+        "maxAge": 99,
+        "gender": "any",
+        "category": "any",
+        "maxIncomeLakh": null
+      },
+      "docIds": ["aadhaar", "addressProof", "businessProof", "bankStatement", "photo"],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, address proof, business proof, bank statement and photo.",
+          "hi": "आधार, पता प्रमाण, कारोबार प्रमाण, बैंक स्टेटमेंट और फोटो जुटाएँ।"
+        },
+        {
+          "en": "Open mudra.org.in and read the lender and loan categories.",
+          "hi": "mudra.org.in खोलें और ऋणदाता व ऋण श्रेणियाँ पढ़ें।"
+        },
+        {
+          "en": "Choose a bank or lender and fill its loan application.",
+          "hi": "बैंक या ऋणदाता चुनकर उसका ऋण आवेदन भरें।"
+        },
+        {
+          "en": "Submit documents and keep the application receipt number.",
+          "hi": "दस्तावेज़ जमा करें और आवेदन रसीद संख्या रखें।"
+        }
+      ]
+    },
+    {
+      "id": "pm-vishwakarma",
+      "name": { "en": "PM Vishwakarma", "hi": "पीएम विश्वकर्मा" },
+      "fullName": {
+        "en": "Pradhan Mantri Vishwakarma Kaushal Samman",
+        "hi": "प्रधानमंत्री विश्वकर्मा कौशल सम्मान"
+      },
+      "benefit": {
+        "en": "Skill training with stipend, toolkit support and a low-interest loan.",
+        "hi": "वज़ीफ़े के साथ कौशल प्रशिक्षण, टूलकिट सहायता और कम ब्याज ऋण।"
+      },
+      "summary": {
+        "en": "Support for traditional artisans and craft workers.",
+        "hi": "पारंपरिक कारीगरों और शिल्पकारों के लिए सहायता।"
+      },
+      "portal": "https://pmvishwakarma.gov.in",
+      "keywords": {
+        "en": ["pm vishwakarma", "vishwakarma", "artisan scheme", "artisan"],
+        "hi": ["विश्वकर्मा", "पीएम विश्वकर्मा", "कारीगर योजना", "कारीगर"],
+        "roman": ["vishwakarma", "karigar yojana", "artisan"]
+      },
+      "rules": {
+        "occupations": ["artisan"],
+        "minAge": 18,
+        "maxAge": 99,
+        "gender": "any",
+        "category": "any",
+        "maxIncomeLakh": null
+      },
+      "docIds": ["aadhaar", "bankPassbook", "aadhaarMobile", "tradeProof"],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, bank passbook, Aadhaar-linked mobile and trade proof.",
+          "hi": "आधार, बैंक पासबुक, आधार से जुड़ा मोबाइल और कारीगरी प्रमाण जुटाएँ।"
+        },
+        {
+          "en": "Open pmvishwakarma.gov.in and choose the artisan registration.",
+          "hi": "pmvishwakarma.gov.in खोलें और कारीगर पंजीकरण चुनें।"
+        },
+        {
+          "en": "Verify Aadhaar and fill your trade and bank details.",
+          "hi": "आधार सत्यापित करें और कारीगरी व बैंक विवरण भरें।"
+        },
+        {
+          "en": "Submit the form and save the acknowledgement number.",
+          "hi": "फ़ॉर्म जमा करें और पावती संख्या सँभालें।"
+        }
+      ]
+    },
+    {
+      "id": "pmsby",
+      "name": { "en": "PM Suraksha Bima Yojana", "hi": "पीएम सुरक्षा बीमा योजना" },
+      "fullName": {
+        "en": "Pradhan Mantri Suraksha Bima Yojana",
+        "hi": "प्रधानमंत्री सुरक्षा बीमा योजना"
+      },
+      "benefit": {
+        "en": "Accident insurance of ₹2 lakh for about ₹20 a year.",
+        "hi": "लगभग ₹20 सालाना पर ₹2 लाख का दुर्घटना बीमा।"
+      },
+      "summary": {
+        "en": "A low-cost accident cover linked to a savings account.",
+        "hi": "बचत खाते से जुड़ा कम खर्च वाला दुर्घटना बीमा।"
+      },
+      "portal": "https://jansuraksha.gov.in",
+      "keywords": {
+        "en": ["pmsby", "suraksha bima", "accident insurance"],
+        "hi": ["सुरक्षा बीमा", "दुर्घटना बीमा", "पीएम सुरक्षा बीमा"],
+        "roman": ["suraksha bima", "durghatna bima", "accident insurance", "pmsby"]
+      },
+      "rules": {
+        "occupations": "any",
+        "minAge": 18,
+        "maxAge": 70,
+        "gender": "any",
+        "category": "any",
+        "maxIncomeLakh": null
+      },
+      "docIds": ["aadhaar", "bankPassbook"],
+      "steps": [
+        {
+          "en": "Gather your Aadhaar and savings account passbook.",
+          "hi": "अपना आधार और बचत खाता पासबुक जुटाएँ।"
+        },
+        {
+          "en": "Open jansuraksha.gov.in and read the enrolment process.",
+          "hi": "jansuraksha.gov.in खोलें और नामांकन प्रक्रिया पढ़ें।"
+        },
+        {
+          "en": "Enrol through your bank, app or branch form.",
+          "hi": "अपने बैंक, ऐप या शाखा फ़ॉर्म से नामांकन करें।"
+        },
+        {
+          "en": "Keep the bank acknowledgement for the yearly debit.",
+          "hi": "सालाना कटौती के लिए बैंक की पावती सँभालें।"
+        }
+      ]
+    },
+    {
+      "id": "pmjjby",
+      "name": { "en": "PM Jeevan Jyoti Bima Yojana", "hi": "पीएम जीवन ज्योति बीमा योजना" },
+      "fullName": {
+        "en": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        "hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना"
+      },
+      "benefit": {
+        "en": "Life insurance of ₹2 lakh for ₹436 a year.",
+        "hi": "₹436 सालाना पर ₹2 लाख का जीवन बीमा।"
+      },
+      "summary": {
+        "en": "A simple life cover linked to a bank account.",
+        "hi": "बैंक खाते से जुड़ा सरल जीवन बीमा।"
+      },
+      "portal": "https://jansuraksha.gov.in",
+      "keywords": {
+        "en": ["pmjjby", "jeevan jyoti", "life insurance"],
+        "hi": ["जीवन ज्योति", "जीवन बीमा", "पीएम जीवन ज्योति"],
+        "roman": ["jeevan jyoti", "life insurance", "pmjjby"]
+      },
+      "rules": {
+        "occupations": "any",
+        "minAge": 18,
+        "maxAge": 50,
+        "gender": "any",
+        "category": "any",
+        "maxIncomeLakh": null
+      },
+      "docIds": ["aadhaar", "bankPassbook"],
+      "steps": [
+        {
+          "en": "Gather your Aadhaar and savings account passbook.",
+          "hi": "अपना आधार और बचत खाता पासबुक जुटाएँ।"
+        },
+        {
+          "en": "Open jansuraksha.gov.in and read the enrolment process.",
+          "hi": "jansuraksha.gov.in खोलें और नामांकन प्रक्रिया पढ़ें।"
+        },
+        {
+          "en": "Enrol through your bank branch, app or net banking.",
+          "hi": "बैंक शाखा, ऐप या नेट बैंकिंग से नामांकन करें।"
+        },
+        {
+          "en": "Save the acknowledgement and check the yearly debit.",
+          "hi": "पावती सँभालें और सालाना कटौती जाँचें।"
+        }
+      ]
+    },
+    {
+      "id": "apy",
+      "name": { "en": "Atal Pension Yojana", "hi": "अटल पेंशन योजना" },
+      "fullName": { "en": "Atal Pension Yojana", "hi": "अटल पेंशन योजना" },
+      "benefit": {
+        "en": "Monthly pension of ₹1,000 to ₹5,000 after age 60.",
+        "hi": "60 वर्ष के बाद ₹1,000 से ₹5,000 मासिक पेंशन।"
+      },
+      "summary": {
+        "en": "A monthly pension plan for eligible bank account holders.",
+        "hi": "पात्र बैंक खाताधारकों के लिए मासिक पेंशन योजना।"
+      },
+      "portal": "https://jansuraksha.gov.in",
+      "keywords": {
+        "en": ["apy", "atal pension", "pension yojana"],
+        "hi": ["अटल पेंशन", "पेंशन योजना", "पेंशन"],
+        "roman": ["atal pension", "pension yojana", "apy"]
+      },
+      "rules": {
+        "occupations": "any",
+        "minAge": 18,
+        "maxAge": 40,
+        "gender": "any",
+        "category": "any",
+        "maxIncomeLakh": null
+      },
+      "docIds": ["aadhaar", "bankPassbook", "aadhaarMobile"],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, savings passbook and Aadhaar-linked mobile.",
+          "hi": "आधार, बचत पासबुक और आधार से जुड़ा मोबाइल जुटाएँ।"
+        },
+        {
+          "en": "Open jansuraksha.gov.in and read the pension options.",
+          "hi": "jansuraksha.gov.in खोलें और पेंशन विकल्प पढ़ें।"
+        },
+        {
+          "en": "Apply through your bank and choose a pension amount.",
+          "hi": "बैंक के ज़रिए आवेदन करें और पेंशन राशि चुनें।"
+        },
+        {
+          "en": "Save the acknowledgement and keep auto-debit active.",
+          "hi": "पावती सँभालें और ऑटो-डेबिट चालू रखें।"
+        }
+      ]
+    },
+    {
+      "id": "pms-sc",
+      "name": {
+        "en": "Post Matric Scholarship for SC Students",
+        "hi": "एससी विद्यार्थियों के लिए पोस्ट मैट्रिक छात्रवृत्ति"
+      },
+      "fullName": {
+        "en": "Post Matric Scholarship for Scheduled Caste Students",
+        "hi": "अनुसूचित जाति विद्यार्थियों के लिए पोस्ट मैट्रिक छात्रवृत्ति"
+      },
+      "benefit": {
+        "en": "Help with fees and a maintenance allowance.",
+        "hi": "फ़ीस में सहायता और रख-रखाव भत्ता।"
+      },
+      "summary": {
+        "en": "Support for SC students continuing after Class 10.",
+        "hi": "कक्षा 10 के बाद पढ़ाई जारी रखने वाले एससी विद्यार्थियों के लिए सहायता।"
+      },
+      "portal": "https://scholarships.gov.in",
+      "keywords": {
+        "en": ["post matric", "sc scholarship", "post matric scholarship", "pms sc"],
+        "hi": ["पोस्ट मैट्रिक", "एससी छात्रवृत्ति", "अनुसूचित जाति छात्रवृत्ति", "पोस्ट मैट्रिक छात्रवृत्ति"],
+        "roman": ["post matric", "sc scholarship", "anusoochit jati chatravriti"]
+      },
+      "rules": {
+        "occupations": ["student"],
+        "minAge": 0,
+        "maxAge": 99,
+        "gender": "any",
+        "category": ["sc"],
+        "maxIncomeLakh": 2.5
+      },
+      "docIds": [
+        "aadhaar",
+        "casteCertificate",
+        "incomeCertificate",
+        "lastMarksheet",
+        "feeReceipt",
+        "bankPassbook"
+      ],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, caste and income certificates, marksheet, fee receipt and passbook.",
+          "hi": "आधार, जाति व आय प्रमाण, अंकतालिका, फ़ीस रसीद और पासबुक जुटाएँ।"
+        },
+        {
+          "en": "Open scholarships.gov.in and choose your scholarship scheme.",
+          "hi": "scholarships.gov.in खोलें और अपनी छात्रवृत्ति योजना चुनें।"
+        },
+        {
+          "en": "Register, fill the form and add bank details.",
+          "hi": "रजिस्टर करें, फ़ॉर्म भरें और बैंक विवरण जोड़ें।"
+        },
+        {
+          "en": "Upload documents and keep the receipt number.",
+          "hi": "दस्तावेज़ अपलोड करें और रसीद संख्या सँभालें।"
+        }
+      ]
+    },
+    {
+      "id": "nmmss",
+      "name": {
+        "en": "National Means-cum-Merit Scholarship",
+        "hi": "राष्ट्रीय मीन्स-कम-मेरिट छात्रवृत्ति"
+      },
+      "fullName": {
+        "en": "National Means-cum-Merit Scholarship Scheme",
+        "hi": "राष्ट्रीय मीन्स-कम-मेरिट छात्रवृत्ति योजना"
+      },
+      "benefit": {
+        "en": "₹12,000 a year for Class 9 to 12.",
+        "hi": "कक्षा 9 से 12 तक सालाना ₹12,000।"
+      },
+      "summary": {
+        "en": "A scholarship for students from Class 9 onwards.",
+        "hi": "कक्षा 9 से आगे पढ़ने वाले विद्यार्थियों के लिए छात्रवृत्ति।"
+      },
+      "portal": "https://scholarships.gov.in",
+      "keywords": {
+        "en": ["nmmss", "means cum merit", "means-cum-merit", "class 8 scholarship"],
+        "hi": ["एनएमएमएसएस", "मीन्स कम मेरिट", "कक्षा 8 छात्रवृत्ति", "मेधा छात्रवृत्ति"],
+        "roman": ["nmmss", "means cum merit", "class 8 scholarship"]
+      },
+      "rules": {
+        "occupations": ["student"],
+        "minAge": 0,
+        "maxAge": 18,
+        "gender": "any",
+        "category": "any",
+        "maxIncomeLakh": 3.5
+      },
+      "docIds": [
+        "aadhaar",
+        "incomeCertificate",
+        "class8Marksheet",
+        "bonafide",
+        "bankPassbook"
+      ],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, income certificate, Class 8 marksheet, bonafide and passbook.",
+          "hi": "आधार, आय प्रमाण, कक्षा 8 अंकतालिका, बोनाफाइड और पासबुक जुटाएँ।"
+        },
+        {
+          "en": "Open scholarships.gov.in and choose the NMMSS section.",
+          "hi": "scholarships.gov.in खोलें और एनएमएमएसएस भाग चुनें।"
+        },
+        {
+          "en": "Register through your school and fill the form.",
+          "hi": "अपने स्कूल के ज़रिए रजिस्टर करें और फ़ॉर्म भरें।"
+        },
+        {
+          "en": "Upload documents and save the receipt number.",
+          "hi": "दस्तावेज़ अपलोड करें और रसीद संख्या सँभालें।"
+        }
+      ]
+    },
+    {
+      "id": "pmuy",
+      "name": { "en": "PM Ujjwala Yojana", "hi": "पीएम उज्ज्वला योजना" },
+      "fullName": {
+        "en": "Pradhan Mantri Ujjwala Yojana",
+        "hi": "प्रधानमंत्री उज्ज्वला योजना"
+      },
+      "benefit": { "en": "A free LPG connection.", "hi": "मुफ़्त एलपीजी कनेक्शन।" },
+      "summary": {
+        "en": "Clean cooking fuel connection for eligible women.",
+        "hi": "पात्र महिलाओं के लिए स्वच्छ रसोई ईंधन कनेक्शन।"
+      },
+      "portal": "https://pmuy.gov.in",
+      "keywords": {
+        "en": ["ujjwala", "pm ujjwala", "lpg connection", "gas connection"],
+        "hi": ["उज्ज्वला", "पीएम उज्ज्वला", "गैस कनेक्शन", "रसोई गैस"],
+        "roman": ["ujjwala", "gas connection", "lpg connection"]
+      },
+      "rules": {
+        "occupations": "any",
+        "minAge": 18,
+        "maxAge": 99,
+        "gender": ["female"],
+        "category": "any",
+        "maxIncomeLakh": 1
+      },
+      "docIds": ["aadhaar", "rationCard", "bankPassbook", "photo"],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, ration or BPL proof, bank passbook and photo.",
+          "hi": "आधार, राशन या बीपीएल प्रमाण, बैंक पासबुक और फोटो जुटाएँ।"
+        },
+        {
+          "en": "Open pmuy.gov.in or visit your LPG distributor.",
+          "hi": "pmuy.gov.in खोलें या अपने एलपीजी वितरक के पास जाएँ।"
+        },
+        {
+          "en": "Fill the connection form and give the bank details.",
+          "hi": "कनेक्शन फ़ॉर्म भरें और बैंक विवरण दें।"
+        },
+        {
+          "en": "Submit the form and keep the distributor receipt.",
+          "hi": "फ़ॉर्म जमा करें और वितरक की रसीद सँभालें।"
+        }
+      ]
+    },
+    {
+      "id": "smile",
+      "name": { "en": "SMILE scholarship", "hi": "स्माइल छात्रवृत्ति" },
+      "fullName": {
+        "en": "SMILE — Support for Marginalised Individuals for Livelihood and Enterprise",
+        "hi": "स्माइल — सीमांत व्यक्तियों की आजीविका और उद्यम सहायता"
+      },
+      "benefit": {
+        "en": "Scholarship support; check current rules.",
+        "hi": "छात्रवृत्ति सहायता; वर्तमान नियम जाँचें।"
+      },
+      "summary": {
+        "en": "Education support for transgender students.",
+        "hi": "ट्रांसजेंडर विद्यार्थियों के लिए शिक्षा सहायता।"
+      },
+      "portal": "https://transgender.dosje.gov.in",
+      "keywords": {
+        "en": ["smile", "transgender scholarship", "transgender scheme"],
+        "hi": ["स्माइल", "ट्रांसजेंडर छात्रवृत्ति", "ट्रांसजेंडर योजना"],
+        "roman": ["smile", "transgender scholarship", "transgender yojana"]
+      },
+      "rules": {
+        "occupations": ["student"],
+        "minAge": 0,
+        "maxAge": 99,
+        "gender": ["transgender"],
+        "category": "any",
+        "maxIncomeLakh": null
+      },
+      "docIds": ["aadhaar", "transgenderCertificate", "studentProof", "bankPassbook"],
+      "steps": [
+        {
+          "en": "Gather Aadhaar, transgender certificate, student proof and passbook.",
+          "hi": "आधार, ट्रांसजेंडर प्रमाण, छात्र प्रमाण और पासबुक जुटाएँ।"
+        },
+        {
+          "en": "Open the official portal and read the current SMILE rules.",
+          "hi": "आधिकारिक पोर्टल खोलें और स्माइल के वर्तमान नियम पढ़ें।"
+        },
+        {
+          "en": "Register and fill the scholarship form carefully.",
+          "hi": "रजिस्टर करें और छात्रवृत्ति फ़ॉर्म ध्यान से भरें।"
+        },
+        {
+          "en": "Upload documents and keep the receipt number.",
+          "hi": "दस्तावेज़ अपलोड करें और रसीद संख्या सँभालें।"
+        }
+      ]
+    }
+  ]
+}

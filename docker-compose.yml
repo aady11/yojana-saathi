@@ -1,0 +1,9 @@
+# One static web service. No application server, database or API keys.
+services:
+  yojana-saathi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    restart: unless-stopped

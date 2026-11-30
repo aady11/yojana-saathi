@@ -1,0 +1,132 @@
+{
+  "faqs": [
+    {
+      "id": "income-certificate",
+      "question": {
+        "en": "How do I get an income certificate?",
+        "hi": "आय प्रमाण पत्र कैसे बनवाऊँ?"
+      },
+      "answer": {
+        "en": "Apply at eMitra or the state e-District portal with income details. Then check the official portal.",
+        "hi": "आय विवरण लेकर eMitra या राज्य के ई-डिस्ट्रिक्ट पोर्टल पर आवेदन करें। फिर आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["income certificate", "income proof", "income paper"],
+        "hi": ["आय प्रमाण पत्र", "आय प्रमाण", "आय का प्रमाण", "आय पत्र"],
+        "roman": ["aay praman", "income certificate", "aay praman patra"]
+      }
+    },
+    {
+      "id": "without-aadhaar",
+      "question": {
+        "en": "Can I apply without Aadhaar?",
+        "hi": "क्या मैं आधार के बिना आवेदन कर सकता हूँ?"
+      },
+      "answer": {
+        "en": "Ask the office which alternate ID it accepts. Carry another photo ID and check the official portal.",
+        "hi": "कार्यालय से वैकल्पिक पहचान पत्र पूछें। दूसरा फोटो पहचान पत्र ले जाएँ; आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["without aadhaar", "no aadhaar", "aadhaar not linked", "alternate id"],
+        "hi": ["बिना आधार", "आधार नहीं है", "आधार के बिना", "दूसरा पहचान पत्र"],
+        "roman": ["aadhaar ke bina", "aadhaar nahi", "bina aadhaar", "alternate id"]
+      }
+    },
+    {
+      "id": "jan-aadhaar",
+      "question": {
+        "en": "What is Jan Aadhaar?",
+        "hi": "जन आधार क्या है?"
+      },
+      "answer": {
+        "en": "Jan Aadhaar is Rajasthan's family identity card for state benefits. Apply at eMitra, then check the official portal.",
+        "hi": "जन आधार राजस्थान का पारिवारिक पहचान पत्र है। eMitra पर बनवाएँ, फिर आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["jan aadhaar", "jan aadhar", "jan card", "rajasthan family card"],
+        "hi": ["जन आधार", "जन आधार कार्ड", "जन कार्ड"],
+        "roman": ["jan aadhaar", "jan aadhar", "jan card"]
+      }
+    },
+    {
+      "id": "link-bank-aadhaar",
+      "question": {
+        "en": "How do I link my bank account to Aadhaar?",
+        "hi": "बैंक खाते को आधार से कैसे जोड़ूँ?"
+      },
+      "answer": {
+        "en": "Visit your bank branch with Aadhaar and account details. Ask the process; check the official portal.",
+        "hi": "आधार और खाता विवरण लेकर बैंक शाखा जाएँ। प्रक्रिया पूछें; आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["link bank", "bank aadhaar link", "aadhaar bank", "link account", "link aadhaar", "seeding"],
+        "hi": ["बैंक आधार लिंक", "आधार बैंक", "खाता जोड़ें", "बैंक से जोड़ें", "बैंक जोड़ें", "आधार से बैंक"],
+        "roman": ["bank aadhaar link", "aadhaar link", "account link", "bank seeding", "bank jode", "aadhaar se bank", "bank se aadhaar", "link aadhaar"]
+      }
+    },
+    {
+      "id": "receipt-number",
+      "question": {
+        "en": "What do I do with the receipt number?",
+        "hi": "रसीद संख्या का क्या करूँ?"
+      },
+      "answer": {
+        "en": "Keep the receipt number shown after you submit. Save a screenshot; check the official portal.",
+        "hi": "फ़ॉर्म जमा करने के बाद दिखी रसीद संख्या सँभालें। स्क्रीनशॉट रखें; आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["receipt number", "receipt", "acknowledgement", "submission number"],
+        "hi": ["रसीद संख्या", "रसीद", "पावती", "आवेदन संख्या"],
+        "roman": ["receipt number", "rasid", "receipt", "acknowledgement number"]
+      }
+    },
+    {
+      "id": "fake-government-site",
+      "question": {
+        "en": "How do I spot a fake government site?",
+        "hi": "फर्जी सरकारी वेबसाइट कैसे पहचानूँ?"
+      },
+      "answer": {
+        "en": "Government portals usually end with gov.in or nic.in and use https. Never share OTP; check the official portal.",
+        "hi": "सरकारी पोर्टल gov.in या nic.in और https इस्तेमाल करते हैं। ओटीपी न दें; आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["fake site", "fake government", "genuine website", "official website", "scam", "fraud site"],
+        "hi": ["फर्जी वेबसाइट", "फर्जी साइट", "नकली साइट", "असली वेबसाइट", "सरकारी साइट"],
+        "roman": ["fake site", "farzi website", "nakli site", "asli website", "scam website"]
+      }
+    },
+    {
+      "id": "ekyc",
+      "question": {
+        "en": "What is eKYC?",
+        "hi": "ई-केवाईसी क्या है?"
+      },
+      "answer": {
+        "en": "eKYC checks identity by Aadhaar OTP or at a bank or CSC. Verify the requester; check the official portal.",
+        "hi": "ई-केवाईसी आधार ओटीपी या बैंक से पहचान जाँचती है। पूछने वाले की पुष्टि करें; आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["ekyc", "e-kyc", "kyc", "aadhaar otp verification"],
+        "hi": ["ई-केवाईसी", "ईकेवाईसी", "केवाईसी", "आधार ओटीपी"],
+        "roman": ["ekyc", "e-kyc", "kyc", "aadhaar otp"]
+      }
+    },
+    {
+      "id": "scheme-not-listed",
+      "question": {
+        "en": "My scheme is not listed. What can I do?",
+        "hi": "मेरी योजना सूची में नहीं है। क्या करूँ?"
+      },
+      "answer": {
+        "en": "This demo lists a few sample schemes. Ask at eMitra or the national portal; check the official portal.",
+        "hi": "इस डेमो में कुछ नमूना योजनाएँ हैं। eMitra पर पूछें या राष्ट्रीय पोर्टल खोजें; आधिकारिक पोर्टल पर जाँचें।"
+      },
+      "keywords": {
+        "en": ["scheme not listed", "my scheme", "not in list", "national portal"],
+        "hi": ["योजना नहीं है", "योजना सूची में नहीं", "मेरी योजना", "राष्ट्रीय पोर्टल"],
+        "roman": ["meri yojana", "scheme not listed", "yojana nahi hai", "list me nahi"]
+      }
+    }
+  ]
+}

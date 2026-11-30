@@ -1,0 +1,676 @@
+{
+  "documents": [
+    {
+      "id": "aadhaar",
+      "name": { "en": "Aadhaar card", "hi": "आधार कार्ड" },
+      "portal": "https://uidai.gov.in",
+      "portalName": "uidai.gov.in",
+      "need": {
+        "en": "Aadhaar number or slip, registered mobile, and identity and address proof.",
+        "hi": "आधार संख्या या पर्ची, पंजीकृत मोबाइल, और पहचान व पता का प्रमाण।"
+      },
+      "steps": [
+        {
+          "en": "Book an appointment at uidai.gov.in or visit an Aadhaar Seva Kendra.",
+          "hi": "uidai.gov.in पर अपॉइंटमेंट बुक करें या आधार सेवा केंद्र जाएँ।"
+        },
+        {
+          "en": "Bring an identity proof, an address proof and a mobile number.",
+          "hi": "पहचान प्रमाण, पता प्रमाण और एक मोबाइल नंबर ले जाएँ।"
+        },
+        {
+          "en": "Complete biometric and OTP verification at the centre.",
+          "hi": "केंद्र पर बायोमेट्रिक और ओटीपी सत्यापन पूरा करें।"
+        },
+        {
+          "en": "Check the printed details, then give consent and enrol or update.",
+          "hi": "छपी जानकारी जाँचें, फिर सहमति दें और नामांकन या सुधार कराएँ।"
+        },
+        {
+          "en": "Download e-Aadhaar from uidai.gov.in and keep a copy.",
+          "hi": "uidai.gov.in से ई-आधार डाउनलोड करें और एक प्रति रखें।"
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "name": { "en": "PAN card", "hi": "पैन कार्ड" },
+      "portal": "https://www.incometax.gov.in",
+      "portalName": "incometax.gov.in",
+      "need": {
+        "en": "Aadhaar number, mobile linked to Aadhaar, and date of birth.",
+        "hi": "आधार संख्या, आधार से जुड़ा मोबाइल, और जन्म तिथि।"
+      },
+      "steps": [
+        {
+          "en": "Open incometax.gov.in and choose Instant e-PAN.",
+          "hi": "incometax.gov.in खोलें और इंस्टेंट ई-पैन चुनें।"
+        },
+        {
+          "en": "Enter Aadhaar and complete OTP verification.",
+          "hi": "आधार दर्ज करें और ओटीपी सत्यापन पूरा करें।"
+        },
+        {
+          "en": "Fill your name, date of birth and contact details.",
+          "hi": "अपना नाम, जन्म तिथि और संपर्क विवरण भरें।"
+        },
+        {
+          "en": "Submit the instant application and note the acknowledgement.",
+          "hi": "इंस्टेंट आवेदन जमा करें और पावती संख्या लिख लें।"
+        },
+        {
+          "en": "Download the PAN PDF and verify your details.",
+          "hi": "पैन पीडीएफ डाउनलोड करें और अपनी जानकारी जाँचें।"
+        }
+      ]
+    },
+    {
+      "id": "voterId",
+      "name": { "en": "Voter ID", "hi": "वोटर आईडी" },
+      "portal": "https://voters.eci.gov.in",
+      "portalName": "voters.eci.gov.in",
+      "need": {
+        "en": "Age proof, address proof, a photo and a mobile number.",
+        "hi": "उम्र का प्रमाण, पता प्रमाण, फोटो और मोबाइल नंबर।"
+      },
+      "steps": [
+        {
+          "en": "Open voters.eci.gov.in and choose Form 6.",
+          "hi": "voters.eci.gov.in खोलें और फॉर्म 6 चुनें।"
+        },
+        {
+          "en": "Fill your name, age, address and family details.",
+          "hi": "अपना नाम, उम्र, पता और परिवार का विवरण भरें।"
+        },
+        {
+          "en": "Upload a photo, age proof and address proof.",
+          "hi": "फोटो, उम्र प्रमाण और पता प्रमाण अपलोड करें।"
+        },
+        {
+          "en": "Submit the form and note the reference number.",
+          "hi": "फॉर्म जमा करें और संदर्भ संख्या लिख लें।"
+        },
+        {
+          "en": "Track the application and collect your voter card.",
+          "hi": "आवेदन की स्थिति देखें और वोटर कार्ड लें।"
+        }
+      ]
+    },
+    {
+      "id": "drivingLicence",
+      "name": { "en": "Driving licence", "hi": "ड्राइविंग लाइसेंस" },
+      "portal": "https://parivahan.gov.in",
+      "portalName": "parivahan.gov.in",
+      "need": {
+        "en": "Age proof, address proof, a photo, and a medical certificate if needed.",
+        "hi": "उम्र प्रमाण, पता प्रमाण, फोटो, और ज़रूरत पर मेडिकल सर्टिफिकेट।"
+      },
+      "steps": [
+        {
+          "en": "Open parivahan.gov.in and apply for a learner's licence first.",
+          "hi": "parivahan.gov.in खोलें और पहले लर्नर लाइसेंस के लिए आवेदन करें।"
+        },
+        {
+          "en": "Fill the form and book the learner's test slot.",
+          "hi": "फॉर्म भरें और लर्नर टेस्ट का समय चुनें।"
+        },
+        {
+          "en": "Pass the learner's test and collect the learner's licence.",
+          "hi": "लर्नर टेस्ट पास करें और लर्नर लाइसेंस लें।"
+        },
+        {
+          "en": "Apply for a driving licence after the learner's period.",
+          "hi": "लर्नर अवधि के बाद ड्राइविंग लाइसेंस के लिए आवेदन करें।"
+        },
+        {
+          "en": "Attend the driving test and download the licence.",
+          "hi": "ड्राइविंग टेस्ट दें और लाइसेंस डाउनलोड करें।"
+        }
+      ]
+    },
+    {
+      "id": "incomeCertificate",
+      "name": { "en": "Income certificate", "hi": "आय प्रमाण पत्र" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Identity, address and family income details.",
+        "hi": "पहचान, पता और परिवार की आय का विवरण।"
+      },
+      "steps": [
+        {
+          "en": "Keep identity, address and family income details ready.",
+          "hi": "पहचान, पता और परिवार की आय का विवरण तैयार रखें।"
+        },
+        {
+          "en": "Visit an eMitra kiosk or the state e-District portal. This is a Rajasthan sample.",
+          "hi": "eMitra कियोस्क या राज्य के ई-डिस्ट्रिक्ट पोर्टल पर जाएँ। यह राजस्थान का नमूना है।"
+        },
+        {
+          "en": "Fill the income certificate form with the family income.",
+          "hi": "परिवार की आय के साथ आय प्रमाण पत्र का फॉर्म भरें।"
+        },
+        {
+          "en": "Check name, income and address, then submit.",
+          "hi": "नाम, आय और पता जाँचें, फिर जमा करें।"
+        },
+        {
+          "en": "Download the certificate and save the receipt number.",
+          "hi": "प्रमाण पत्र डाउनलोड करें और रसीद संख्या सँभालें।"
+        }
+      ]
+    },
+    {
+      "id": "landRecord",
+      "name": { "en": "Land record", "hi": "भूमि रिकॉर्ड" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Owner name, village, khata or khasra number, and identity proof.",
+        "hi": "मालिक का नाम, गाँव, खाता या खसरा संख्या, और पहचान प्रमाण।"
+      },
+      "steps": [
+        {
+          "en": "Ask at the village office or an eMitra kiosk. This is a Rajasthan sample.",
+          "hi": "गाँव के कार्यालय या eMitra कियोस्क पर पूछें। यह राजस्थान का नमूना है।"
+        },
+        {
+          "en": "Give the village, khata or khasra and owner details.",
+          "hi": "गाँव, खाता या खसरा और मालिक का विवरण दें।"
+        },
+        {
+          "en": "Check the record extract for names and area.",
+          "hi": "रिकॉर्ड की नकल में नाम और क्षेत्रफल जाँचें।"
+        },
+        {
+          "en": "Request a certified copy if the bank needs it.",
+          "hi": "अगर बैंक माँगे तो प्रमाणित प्रति लें।"
+        },
+        {
+          "en": "Keep the latest copy and check the official portal.",
+          "hi": "ताज़ा प्रति रखें और आधिकारिक पोर्टल पर जाँचें।"
+        }
+      ]
+    },
+    {
+      "id": "bankPassbook",
+      "name": { "en": "Bank passbook", "hi": "बैंक पासबुक" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Bank account number, identity proof, and a recent photo.",
+        "hi": "बैंक खाता संख्या, पहचान प्रमाण, और हाल की फोटो।"
+      },
+      "steps": [
+        {
+          "en": "Visit your bank branch or open the bank app.",
+          "hi": "अपनी बैंक शाखा जाएँ या बैंक ऐप खोलें।"
+        },
+        {
+          "en": "Give the account number and verify your identity.",
+          "hi": "खाता संख्या दें और अपनी पहचान सत्यापित करें।"
+        },
+        {
+          "en": "Ask for a passbook update or account statement.",
+          "hi": "पासबुक अपडेट या खाता विवरण माँगें।"
+        },
+        {
+          "en": "Check your name, account number and IFSC.",
+          "hi": "अपना नाम, खाता संख्या और आईएफएससी जाँचें।"
+        },
+        {
+          "en": "Keep the first page and latest entries readable.",
+          "hi": "पहला पृष्ठ और हाल की प्रविष्टियाँ साफ़ रखें।"
+        }
+      ]
+    },
+    {
+      "id": "aadhaarMobile",
+      "name": { "en": "Mobile linked to Aadhaar", "hi": "आधार से जुड़ा मोबाइल" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Aadhaar number, the mobile to update, and identity proof.",
+        "hi": "आधार संख्या, जोड़ने वाला मोबाइल, और पहचान प्रमाण।"
+      },
+      "steps": [
+        {
+          "en": "Visit a telecom store or an Aadhaar centre.",
+          "hi": "टेलीकॉम स्टोर या आधार केंद्र जाएँ।"
+        },
+        {
+          "en": "Give Aadhaar and complete OTP or biometric checks.",
+          "hi": "आधार दें और ओटीपी या बायोमेट्रिक जाँच पूरी करें।"
+        },
+        {
+          "en": "Ask to update or link the mobile number.",
+          "hi": "मोबाइल नंबर जोड़ने या अपडेट करने को कहें।"
+        },
+        {
+          "en": "Confirm the number with a test OTP.",
+          "hi": "एक टेस्ट ओटीपी से नंबर की पुष्टि करें।"
+        },
+        {
+          "en": "Keep the acknowledgement and check the official portal.",
+          "hi": "पावती रखें और आधिकारिक पोर्टल पर जाँचें।"
+        }
+      ]
+    },
+    {
+      "id": "addressProof",
+      "name": { "en": "Address proof", "hi": "पता प्रमाण" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "A document in your name showing your current address.",
+        "hi": "आपके नाम का दस्तावेज़ जिस पर वर्तमान पता हो।"
+      },
+      "steps": [
+        {
+          "en": "Pick a proof you have, like a utility bill or rent paper.",
+          "hi": "अपने पास मौजूद प्रमाण चुनें, जैसे बिजली बिल या किराए का कागज़।"
+        },
+        {
+          "en": "Check that your name and current address match.",
+          "hi": "जाँचें कि नाम और वर्तमान पता मेल खाते हैं।"
+        },
+        {
+          "en": "Ask the scheme office which proofs it accepts.",
+          "hi": "योजना कार्यालय से पूछें कि कौन-से प्रमाण मान्य हैं।"
+        },
+        {
+          "en": "Keep a clear scan and a photocopy.",
+          "hi": "साफ़ स्कैन और एक फोटोकॉपी रखें।"
+        },
+        {
+          "en": "Take the original if you visit an office.",
+          "hi": "कार्यालय जाएँ तो मूल दस्तावेज़ ले जाएँ।"
+        }
+      ]
+    },
+    {
+      "id": "businessProof",
+      "name": { "en": "Business proof", "hi": "कारोबार प्रमाण" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Any record that shows your business or trade.",
+        "hi": "कोई भी दस्तावेज़ जो आपका कारोबार या काम दिखाए।"
+      },
+      "steps": [
+        {
+          "en": "Use a shop licence, registration or trade record if available.",
+          "hi": "अगर हो तो दुकान लाइसेंस, पंजीकरण या कारोबार रिकॉर्ड इस्तेमाल करें।"
+        },
+        {
+          "en": "Ask the lender or office which proof it accepts.",
+          "hi": "ऋणदाता या कार्यालय से पूछें कि कौन-सा प्रमाण मान्य है।"
+        },
+        {
+          "en": "Keep a clear copy of the record.",
+          "hi": "रिकॉर्ड की साफ़ प्रति रखें।"
+        },
+        {
+          "en": "Take the original for verification.",
+          "hi": "सत्यापन के लिए मूल दस्तावेज़ ले जाएँ।"
+        },
+        {
+          "en": "Ask for a written list of missing papers.",
+          "hi": "बाकी दस्तावेज़ों की लिखित सूची माँगें।"
+        }
+      ]
+    },
+    {
+      "id": "bankStatement",
+      "name": { "en": "Six months' bank statement", "hi": "छह महीने का बैंक स्टेटमेंट" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Bank account details and statements for the period requested.",
+        "hi": "बैंक खाता विवरण और माँगी गई अवधि का स्टेटमेंट।"
+      },
+      "steps": [
+        {
+          "en": "Visit your bank or open net banking.",
+          "hi": "अपने बैंक जाएँ या नेट बैंकिंग खोलें।"
+        },
+        {
+          "en": "Ask for a statement for the period requested.",
+          "hi": "माँगी गई अवधि का स्टेटमेंट लें।"
+        },
+        {
+          "en": "Check that your name and account number are visible.",
+          "hi": "जाँचें कि आपका नाम और खाता संख्या दिख रही है।"
+        },
+        {
+          "en": "Get a stamped copy if the lender asks.",
+          "hi": "अगर ऋणदाता कहे तो मुहर लगी प्रति लें।"
+        },
+        {
+          "en": "Save a PDF and keep it safe.",
+          "hi": "पीडीएफ सहेजें और सुरक्षित रखें।"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "name": { "en": "Passport-size photo", "hi": "पासपोर्ट साइज़ फोटो" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "A recent passport-size photo in the size the form asks for.",
+        "hi": "फ़ॉर्म में माँगे गए आकार की हाल की पासपोर्ट साइज़ फोटो।"
+      },
+      "steps": [
+        {
+          "en": "Go to a photo studio or use a photo booth.",
+          "hi": "फोटो स्टूडियो जाएँ या फोटो बूथ इस्तेमाल करें।"
+        },
+        {
+          "en": "Ask for the size and background the form needs.",
+          "hi": "फ़ॉर्म के अनुसार आकार और बैकग्राउंड बताएँ।"
+        },
+        {
+          "en": "Check that the face is clear and without a hat.",
+          "hi": "जाँचें कि चेहरा साफ़ दिखे और टोपी न हो।"
+        },
+        {
+          "en": "Keep a few prints and a digital copy.",
+          "hi": "कुछ प्रिंट और एक डिजिटल प्रति रखें।"
+        },
+        {
+          "en": "Do not write on the photo unless asked.",
+          "hi": "बिना कहे फोटो पर कुछ न लिखें।"
+        }
+      ]
+    },
+    {
+      "id": "tradeProof",
+      "name": { "en": "Trade proof", "hi": "कारीगरी प्रमाण" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Any record that shows your artisan trade or work.",
+        "hi": "कोई भी दस्तावेज़ जो आपकी कारीगरी का काम दिखाए।"
+      },
+      "steps": [
+        {
+          "en": "Ask your employer or buyers which proof they can give.",
+          "hi": "मालिक या खरीदार से पूछें कि कौन-सा प्रमाण दे सकते हैं।"
+        },
+        {
+          "en": "Use a trade certificate, work order or tool record.",
+          "hi": "कारीगरी प्रमाण पत्र, काम का आदेश या औज़ार रिकॉर्ड इस्तेमाल करें।"
+        },
+        {
+          "en": "Include photos of your work if accepted.",
+          "hi": "अगर स्वीकार हो तो अपने काम की फोटो जोड़ें।"
+        },
+        {
+          "en": "Take the original for verification.",
+          "hi": "सत्यापन के लिए मूल दस्तावेज़ ले जाएँ।"
+        },
+        {
+          "en": "Ask the office what else it accepts.",
+          "hi": "कार्यालय से पूछें कि और क्या मान्य है।"
+        }
+      ]
+    },
+    {
+      "id": "casteCertificate",
+      "name": { "en": "Caste certificate", "hi": "जाति प्रमाण पत्र" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Identity, address, family details and the community name.",
+        "hi": "पहचान, पता, परिवार का विवरण और समुदाय का नाम।"
+      },
+      "steps": [
+        {
+          "en": "Apply at eMitra or the state e-District portal. This is a sample.",
+          "hi": "eMitra या राज्य के ई-डिस्ट्रिक्ट पोर्टल पर आवेदन करें। यह नमूना है।"
+        },
+        {
+          "en": "Fill the form with family and community details.",
+          "hi": "परिवार और समुदाय के विवरण से फॉर्म भरें।"
+        },
+        {
+          "en": "Attach identity, address and family documents.",
+          "hi": "पहचान, पता और परिवार के दस्तावेज़ जोड़ें।"
+        },
+        {
+          "en": "Check the details and submit the form.",
+          "hi": "विवरण जाँचें और फॉर्म जमा करें।"
+        },
+        {
+          "en": "Download the certificate and keep the receipt.",
+          "hi": "प्रमाण पत्र डाउनलोड करें और रसीद रखें।"
+        }
+      ]
+    },
+    {
+      "id": "lastMarksheet",
+      "name": { "en": "Last marksheet", "hi": "पिछली अंकतालिका" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Your most recent mark sheet and a school or college record.",
+        "hi": "आपकी सबसे नई अंकतालिका और स्कूल या कॉलेज का रिकॉर्ड।"
+      },
+      "steps": [
+        {
+          "en": "Ask your school or board for the latest marksheet.",
+          "hi": "स्कूल या बोर्ड से नई अंकतालिका लें।"
+        },
+        {
+          "en": "Check that your name and roll number match your ID.",
+          "hi": "जाँचें कि नाम और रोल नंबर पहचान पत्र से मेल खाते हैं।"
+        },
+        {
+          "en": "Keep an original and a clean scan.",
+          "hi": "मूल प्रति और साफ़ स्कैन रखें।"
+        },
+        {
+          "en": "Ask the office for a duplicate if it is lost.",
+          "hi": "खो जाने पर कार्यालय से दूसरी प्रति माँगें।"
+        },
+        {
+          "en": "Save a digital copy before submitting.",
+          "hi": "जमा करने से पहले डिजिटल प्रति सहेजें।"
+        }
+      ]
+    },
+    {
+      "id": "feeReceipt",
+      "name": { "en": "Fee receipt", "hi": "फ़ीस रसीद" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "The fee receipt from your school, college or institute.",
+        "hi": "स्कूल, कॉलेज या संस्थान से मिली फ़ीस रसीद।"
+      },
+      "steps": [
+        {
+          "en": "Ask the accounts office for a receipt.",
+          "hi": "लेखा कार्यालय से रसीद माँगें।"
+        },
+        {
+          "en": "Check your name, course and receipt number.",
+          "hi": "अपना नाम, कोर्स और रसीद संख्या जाँचें।"
+        },
+        {
+          "en": "Ask for a stamped copy if the portal needs it.",
+          "hi": "पोर्टल माँगे तो मुहर लगी प्रति लें।"
+        },
+        {
+          "en": "Scan both sides clearly.",
+          "hi": "दोनों तरफ़ का साफ़ स्कैन करें।"
+        },
+        {
+          "en": "Keep the original and note the receipt number.",
+          "hi": "मूल रसीद रखें और रसीद संख्या लिख लें।"
+        }
+      ]
+    },
+    {
+      "id": "class8Marksheet",
+      "name": { "en": "Class 8 marksheet", "hi": "कक्षा 8 अंकतालिका" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "The Class 8 mark sheet and school bonafide details.",
+        "hi": "कक्षा 8 अंकतालिका और स्कूल बोनाफाइड विवरण।"
+      },
+      "steps": [
+        {
+          "en": "Ask your school for the Class 8 mark sheet.",
+          "hi": "स्कूल से कक्षा 8 अंकतालिका माँगें।"
+        },
+        {
+          "en": "Check your name and roll number on it.",
+          "hi": "उस पर अपना नाम और रोल नंबर जाँचें।"
+        },
+        {
+          "en": "Collect a bonafide certificate from the school.",
+          "hi": "स्कूल से बोनाफाइड प्रमाण पत्र लें।"
+        },
+        {
+          "en": "Keep a clear scan of both papers.",
+          "hi": "दोनों कागज़ों का साफ़ स्कैन रखें।"
+        },
+        {
+          "en": "Ask the school if the board copy is needed.",
+          "hi": "स्कूल से पूछें कि बोर्ड की प्रति चाहिए या नहीं।"
+        }
+      ]
+    },
+    {
+      "id": "bonafide",
+      "name": { "en": "Bonafide certificate", "hi": "बोनाफाइड प्रमाण पत्र" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "A bonafide certificate from your school or college.",
+        "hi": "आपके स्कूल या कॉलेज से बोनाफाइड प्रमाण पत्र।"
+      },
+      "steps": [
+        {
+          "en": "Visit your school or college office.",
+          "hi": "अपने स्कूल या कॉलेज के कार्यालय जाएँ।"
+        },
+        {
+          "en": "Ask for a bonafide student certificate.",
+          "hi": "बोनाफाइड छात्र प्रमाण पत्र माँगें।"
+        },
+        {
+          "en": "Give your class, roll number and identity.",
+          "hi": "अपनी कक्षा, रोल नंबर और पहचान बताएँ।"
+        },
+        {
+          "en": "Check the signature and school stamp.",
+          "hi": "हस्ताक्षर और स्कूल की मुहर जाँचें।"
+        },
+        {
+          "en": "Keep the original and a scan.",
+          "hi": "मूल प्रमाण पत्र और स्कैन रखें।"
+        }
+      ]
+    },
+    {
+      "id": "rationCard",
+      "name": { "en": "Ration card or BPL proof", "hi": "राशन कार्ड या बीपीएल प्रमाण" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Ration card details, identity proof and family details.",
+        "hi": "राशन कार्ड विवरण, पहचान प्रमाण और परिवार का विवरण।"
+      },
+      "steps": [
+        {
+          "en": "Ask at the food department or an eMitra kiosk. This is a sample.",
+          "hi": "खाद्य विभाग या eMitra कियोस्क पर पूछें। यह नमूना है।"
+        },
+        {
+          "en": "Fill the form with family and address details.",
+          "hi": "परिवार और पते के विवरण से फॉर्म भरें।"
+        },
+        {
+          "en": "Attach identity and address proofs.",
+          "hi": "पहचान और पता प्रमाण जोड़ें।"
+        },
+        {
+          "en": "Check the details and submit.",
+          "hi": "विवरण जाँचें और जमा करें।"
+        },
+        {
+          "en": "Download or collect the card and keep the receipt.",
+          "hi": "कार्ड डाउनलोड या लें और रसीद सँभालें।"
+        }
+      ]
+    },
+    {
+      "id": "transgenderCertificate",
+      "name": { "en": "Transgender identity certificate", "hi": "ट्रांसजेंडर पहचान प्रमाण पत्र" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "Identity proof, an application, and the certificate your authority gives.",
+        "hi": "पहचान प्रमाण, आवेदन, और अधिकारी द्वारा दिया जाने वाला प्रमाण पत्र।"
+      },
+      "steps": [
+        {
+          "en": "Ask at the district office or the official portal.",
+          "hi": "जिला कार्यालय या आधिकारिक पोर्टल पर पूछें।"
+        },
+        {
+          "en": "Fill the identity certificate application.",
+          "hi": "पहचान प्रमाण पत्र का आवेदन भरें।"
+        },
+        {
+          "en": "Attach identity proof and a photo.",
+          "hi": "पहचान प्रमाण और फोटो जोड़ें।"
+        },
+        {
+          "en": "Complete the verification the office asks for.",
+          "hi": "कार्यालय जो सत्यापन कहे, उसे पूरा करें।"
+        },
+        {
+          "en": "Keep the certificate safe and check the official portal.",
+          "hi": "प्रमाण पत्र सुरक्षित रखें और आधिकारिक पोर्टल पर जाँचें।"
+        }
+      ]
+    },
+    {
+      "id": "studentProof",
+      "name": { "en": "Student proof", "hi": "छात्र प्रमाण" },
+      "portal": null,
+      "portalName": null,
+      "need": {
+        "en": "A current school or college ID, or a bonafide certificate.",
+        "hi": "वर्तमान स्कूल या कॉलेज आईडी, या बोनाफाइड प्रमाण पत्र।"
+      },
+      "steps": [
+        {
+          "en": "Ask the school or college office.",
+          "hi": "स्कूल या कॉलेज के कार्यालय से पूछें।"
+        },
+        {
+          "en": "Ask for a current ID or bonafide letter.",
+          "hi": "वर्तमान आईडी या बोनाफाइड पत्र माँगें।"
+        },
+        {
+          "en": "Check your name, course and year.",
+          "hi": "अपना नाम, कोर्स और वर्ष जाँचें।"
+        },
+        {
+          "en": "Keep the original and a scan.",
+          "hi": "मूल और स्कैन रखें।"
+        },
+        {
+          "en": "Take it to the scheme office for verification.",
+          "hi": "सत्यापन के लिए योजना कार्यालय ले जाएँ।"
+        }
+      ]
+    }
+  ]
+}
